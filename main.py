@@ -62,7 +62,6 @@ class Ball:
             self.vy = -abs(self.vy)
 
     def bounce_off(self, paddle: Paddle) -> None:
-        """Отскок от ракетки с небольшим ускорением."""
         self.vx = -self.vx
         if self.vx > 0:
             self.rect.left = paddle.rect.right
